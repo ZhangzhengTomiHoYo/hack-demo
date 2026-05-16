@@ -1,0 +1,31 @@
+{
+  "parallel_title": "全场围观，渣男社死",
+  "scenes": [
+    {
+      "index": 1,
+      "image_prompt": "公司年会大屏幕亮起，女主走上台，麦克风在手，手绘漫画风，远景",
+      "narration": "她接过了麦克风，没人知道她要做什么。",
+      "image_url": "https://placehold.co/600x600/2a1a4a/ffd166/png?text=02-1"
+    },
+    {
+      "index": 2,
+      "image_prompt": "大屏幕播放男主和绿茶闺蜜的暧昧聊天截图，全场震惊，手绘漫画风",
+      "narration": "聊天记录、定位、消费账单，逐条跳出。",
+      "image_url": "https://placehold.co/600x600/2a1a4a/ffd166/png?text=02-2"
+    },
+    {
+      "index": 3,
+      "image_prompt": "男人脸色惨白瘫坐，绿茶闺蜜捂脸欲逃，同事低声议论，手绘漫画风，全景",
+      "narration": "他想跑，腿却抬不起来。",
+      "image_url": "https://placehold.co/600x600/2a1a4a/ffd166/png?text=02-3"
+    },
+    {
+      "index": 4,
+      "image_prompt": "女主放下麦克风，平静离场，掌声渐起，手绘漫画风，背影",
+      "narration": "我只是来上交一份「真相」。",
+      "image_url": "https://placehold.co/600x600/2a1a4a/ffd166/png?text=02-4"
+    }
+  ],
+  "share_hook": "她不发疯，只让真相说话——",
+  "shuang_score": 10
+}

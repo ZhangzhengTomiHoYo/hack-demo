@@ -1,0 +1,35 @@
+{
+  "parallel_title": "三年归来烬天才",
+  "scenes": [
+    {
+      "index": 1,
+      "image_prompt": "近景构图，大厅正中，少年萧炎——黑发凌乱、面容清秀却眼神隐忍——单膝微弓，一张卷轴甩落在他脚边地面，卷轴上赫然写着「废物」二字。白衣华贵的纳兰嫣然居高临下，嘴角带着一丝冷笑，周围族人交头接耳。萧炎低垂的拳头青筋暴起，光线从侧窗斜射，将他半张脸埋入阴影，压抑感扑面而来。",
+      "narration": "退婚书落地，满堂哄笑，唯有他攥紧了拳。",
+      "image_url": "/api/media/01-doupo/image/preset_03_s1.png",
+      "video_url": "/api/media/01-doupo/video/preset_03_s1.mp4"
+    },
+    {
+      "index": 2,
+      "image_prompt": "全景构图，深山云雾之间，同一少年萧炎——黑发束起、眉宇间多了一丝锐气——盘坐于熔岩裂缝之上，周身涌动着幽蓝色焚诀火焰。悬于半空的戒指散出一道苍老虚影，正是白须飘飘的药老药尘，神情严厉地俯视指点。岩浆光芒将两人轮廓镀成金红，背景是千仞绝壁，孤峰刺天，三年光阴在此浓缩。",
+      "narration": "三年，无人知晓，他在地狱里淬的什么火。",
+      "image_url": "/api/media/01-doupo/image/preset_03_s2.png",
+      "video_url": "/api/media/01-doupo/video/preset_03_s2.mp4"
+    },
+    {
+      "index": 3,
+      "image_prompt": "特写构图，萧炎——黑发飞扬、眼瞳已燃起金莲火色——单手托起一朵旋转绽放的「佛怒火莲」，莲瓣由青色渐变为赤金，灼热气浪将周围空气扭曲成波纹。对面纳兰嫣然白衣被气浪吹乱、发丝散落，第一次从眼底升起真实的惊惧。云岚宗大殿廊柱在爆炸气浪中碎裂，碎石四散，画面冲击力极强。",
+      "narration": "「少宗主，这一掌，替三年前的卷轴还礼。」",
+      "image_url": "/api/media/01-doupo/image/preset_03_s3.png",
+      "video_url": "/api/media/01-doupo/video/preset_03_s3.mp4"
+    },
+    {
+      "index": 4,
+      "image_prompt": "远景构图，云岚宗宗门广场，蓝天之下，萧炎——黑发猎猎、背脊笔直——单指拈起那张退婚书，随手投入掌心余烬的火莲，卷轴在金莲火中瞬间化为飞灰，火星四溅如流星。纳兰嫣然跌坐于地，神情复杂地仰望。四周云岚宗弟子鸦雀无声。画面视角极低，少年身形被朝阳拉出长长的影子，意气风发，天地为衬。",
+      "narration": "灰烬散尽，他转身，不再回头。",
+      "image_url": "/api/media/01-doupo/image/preset_03_s4.png",
+      "video_url": "/api/media/01-doupo/video/preset_03_s4.mp4"
+    }
+  ],
+  "share_hook": "废物？三年后他亲手烧掉答案",
+  "shuang_score": 9
+}

@@ -1,0 +1,31 @@
+{
+  "parallel_title": "她转身就走，遇见光",
+  "scenes": [
+    {
+      "index": 1,
+      "image_prompt": "女主在公寓门口收拾行李，神情释然，手绘漫画风，中景",
+      "narration": "这一次，她没有再回头。",
+      "image_url": "https://placehold.co/600x600/2a1a4a/ffd166/png?text=03-1"
+    },
+    {
+      "index": 2,
+      "image_prompt": "女主在咖啡馆专注工作，对面陌生男士礼貌递上一份资料，手绘漫画风",
+      "narration": "新的城市，新的项目，新的同事。",
+      "image_url": "https://placehold.co/600x600/2a1a4a/ffd166/png?text=03-2"
+    },
+    {
+      "index": 3,
+      "image_prompt": "女主在颁奖台上接过奖杯，灯光打在脸上，手绘漫画风，远景",
+      "narration": "她终于站在了属于自己的光里。",
+      "image_url": "https://placehold.co/600x600/2a1a4a/ffd166/png?text=03-3"
+    },
+    {
+      "index": 4,
+      "image_prompt": "海边日落，女主与新伴侣牵手散步，背影温暖，手绘漫画风",
+      "narration": "原来好好爱自己，世界会顺着光找过来。",
+      "image_url": "https://placehold.co/600x600/2a1a4a/ffd166/png?text=03-4"
+    }
+  ],
+  "share_hook": "走出错的人，才遇到对的光——",
+  "shuang_score": 9
+}

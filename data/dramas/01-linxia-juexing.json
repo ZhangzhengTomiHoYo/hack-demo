@@ -1,0 +1,37 @@
+{
+  "id": "01-linxia-juexing",
+  "title": "《林夏觉醒》",
+  "genre": "都市情感",
+  "emotion_type": "憋屈",
+  "trigger_moment": "女主发现男友出轨，反而道歉说自己不够好",
+  "plot_summary": "林夏在公司聚餐时撞见男友陈昊和闺蜜苏苏暧昧。回到家，她没有质问，反而哽咽着说：'是我不够好，对不起。'陈昊冷笑：'你能不能别这么作。'",
+  "characters": [
+    { "name": "林夏", "role": "女主", "trait": "自我贬低、习惯讨好" },
+    { "name": "陈昊", "role": "渣男友", "trait": "PUA 高手、冷暴力" },
+    { "name": "苏苏", "role": "绿茶闺蜜", "trait": "表面温柔，背后捅刀" }
+  ],
+  "conflict_focus": "女主自我贬低 + 渣男 PUA + 闺蜜背叛",
+  "card_copy": "她不该道歉。点这里，AI 帮她怼回去",
+  "thumbnail_hint": "深色调，女主低头流泪，背景是模糊的男主和绿茶闺蜜",
+  "preset_reversals": [
+    {
+      "id": "preset_01",
+      "label": "让她怼回去",
+      "intent": "女主当场识破 PUA，言辞犀利反击，渣男闺蜜双双破防"
+    },
+    {
+      "id": "preset_02",
+      "label": "让渣男社死",
+      "intent": "女主曝光出轨证据，公司全员围观渣男身败名裂"
+    },
+    {
+      "id": "preset_03",
+      "label": "给她一个 HE",
+      "intent": "女主果断分手，遇到真心待她的新角色，事业爱情双丰收"
+    }
+  ],
+  "fewshot_example": {
+    "user_input": "我要女主当场甩出录音，渣男跪地求饶",
+    "ideal_output_id": "preset_01"
+  }
+}

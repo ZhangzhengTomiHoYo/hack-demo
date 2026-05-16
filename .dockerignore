@@ -1,0 +1,47 @@
+# Docker 构建上下文排除规则
+# 目标：build context 越小越好，加快上传 + 减少镜像体积
+
+# 版本控制
+.git/
+.gitignore
+.dockerignore
+
+# 环境变量（绝不入容器）
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.local
+
+# 前端整套（容器只需要 Go 后端）
+frontend/
+
+# 数据 + 视频（运行时通过 volume 挂载，不入镜像）
+data/
+backend/video/
+
+# 编辑器/IDE
+.vscode/
+.idea/
+.claude/
+
+# 文档/方案/旧资料
+*.md
+docs/
+prompts/
+短剧/
+方案-*.md
+
+# 部署脚本（不需要打进镜像）
+deploy/
+
+# Go 编译缓存
+**/*.exe
+**/*.exe~
+**/*.dll
+**/*.so
+**/*.dylib
+
+# OS 文件
+.DS_Store
+Thumbs.db

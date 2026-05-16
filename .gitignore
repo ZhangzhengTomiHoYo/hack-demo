@@ -1,0 +1,40 @@
+# ─── 根目录 .gitignore ───
+
+# 环境变量（含 API key）
+.env
+.env.local
+backend/.env
+backend/.env.local
+
+# 编辑器
+.vscode/
+.idea/
+.claude/
+
+# 前端构建产物 + 依赖
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Go 编译产物
+*.exe
+*.exe~
+*.test
+*.out
+backend/server
+backend/__debug_bin*
+
+# Python 临时（prepare.py 可能生成的）
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+
+# 临时短剧目录（已经迁移进 data/ 与 backend/video/）
+短剧/
+
+# Docker 卷数据（如有）
+docker-data/

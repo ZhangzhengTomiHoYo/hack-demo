@@ -1,0 +1,49 @@
+# 黑客松「平行宇宙·命运逆转卡」后端
+#
+# 单服务（hackathon-backend）：
+#   - Go + Gin
+#   - 绑 127.0.0.1:8090（仅本地，不开公网，对外靠主机 nginx 反代）
+#   - data/ 与 backend/video/ 作为只读 volume 挂进容器，更新内容不用重建镜像
+#
+# 本地启动：
+#   docker compose up -d --build
+#   curl http://127.0.0.1:8090/healthz
+#   curl http://127.0.0.1:8090/api/feed
+#
+# 部署到服务器（git pull 后）：
+#   docker compose up -d --build
+#   nginx -t && systemctl reload nginx
+
+services:
+  hackathon-backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: hackathon-team-v1:latest
+    container_name: hackathon-backend
+    restart: unless-stopped
+
+    # 关键：只绑 127.0.0.1，不暴露公网端口
+    # 腾讯云防火墙就算开了 8090 也没用，因为没绑 0.0.0.0
+    ports:
+      - "127.0.0.1:8090:8090"
+
+    environment:
+      ADDR: ":8090"
+      DATA_PATH: "/data"
+      VIDEO_PATH: "/video"
+      # 如果以后想在容器内跑 cmd/prepare，再开 OPENAI_API_KEY；
+      # 当前 runtime 不需要它。
+      # OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+
+    volumes:
+      # 剧情 JSON + 预生成的图片/视频
+      - ./data:/data:ro
+      # 主视频源文件（斗破苍穹.mp4 / 短剧.mp4）
+      - ./backend/video:/video:ro
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

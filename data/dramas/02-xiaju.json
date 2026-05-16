@@ -1,0 +1,183 @@
+{
+  "id": "02-xiaju",
+  "type": "inline_branch",
+  "title": "短剧",
+  "genre": "都市",
+  "emotion_type": "憋屈",
+  "trigger_moment": "下人贺景川替小女孩朵朵挡了四少爷的玻璃杯，被殴打全家无能为力",
+  "plot_summary": "豪宅客厅，四少爷（穿金色虎纹丝绸睡袍）因为一句顶嘴举起玻璃水杯就要往下砸，下人贺景川替小女孩朵朵挡在前面。四少爷拳脚相加，张妈跪着哀求也救不了儿子，全场无人能阻止他作威作福——直到容小姐霸气出场，一句「下去」让整个纪家安静下来。",
+  "characters": [
+    {
+      "name": "四少爷",
+      "role": "反派",
+      "trait": "穿金色虎纹丝绸睡袍，跋扈嚣张"
+    },
+    {
+      "name": "贺景川",
+      "role": "主角",
+      "trait": "下人，浅灰衬衫，隐忍坚毅"
+    },
+    {
+      "name": "朵朵",
+      "role": "配角",
+      "trait": "6 岁小女孩，扎双马尾"
+    },
+    {
+      "name": "张妈",
+      "role": "配角",
+      "trait": "贺景川母亲，跪求宽恕"
+    },
+    {
+      "name": "松果",
+      "role": "宠物",
+      "trait": "小型短毛犬"
+    },
+    {
+      "name": "容小姐",
+      "role": "救星",
+      "trait": "穿旗袍，霸气出场"
+    }
+  ],
+  "conflict_focus": "下人被欺凌而无力反抗",
+  "card_copy": "贺景川挨打的每一刻，你都能改写",
+  "thumbnail_hint": "四少爷举杯，贺景川低头攥拳",
+  "fewshot_example": {},
+  "nodes": [
+    {
+      "id": "node1",
+      "trigger_time": 18,
+      "resume_time": 24,
+      "card_title": "杯子要砸下来了！",
+      "card_subtitle": "后面的剧情，你想怎么演？",
+      "social_proof": "已有 2.3w 人改写了这段",
+      "options": [
+        {
+          "id": "A",
+          "label": "贺景川徒手捏碎杯子",
+          "image_filename": "node1_a.png",
+          "video_filename": "node1_a.mp4",
+          "narration": "贺景川一个箭步冲过来跪着接住杯子，五指发力「咔嚓」捏碎。玻璃渣混着水从指缝流下，他眼神死盯四少爷。",
+          "duration": 5
+        },
+        {
+          "id": "B",
+          "label": "松果撞腿，杯子脱手",
+          "image_filename": "node1_b.png",
+          "video_filename": "node1_b.mp4",
+          "narration": "松果突然冲出撞向四少爷的小腿，杯子脱手砸地粉碎，贺景川一把把朵朵拉到怀里护着。",
+          "duration": 5
+        },
+        {
+          "id": "C",
+          "label": "原视频",
+          "duration": 0
+        }
+      ]
+    },
+    {
+      "id": "node2",
+      "trigger_time": 41,
+      "resume_time": 46,
+      "card_title": "四少爷的拳头又来了！",
+      "card_subtitle": "贺景川怎么办？",
+      "social_proof": "已有 1.8w 人改写了这段",
+      "options": [
+        {
+          "id": "A",
+          "label": "借力打偏，四少爷踉跄",
+          "image_filename": "node2_a.png",
+          "video_filename": "node2_a.mp4",
+          "narration": "四少爷一脚踹下来，贺景川双手顺势一抱小腿往旁一送——四少爷踉跄一下，单膝差点跪地。",
+          "duration": 4
+        },
+        {
+          "id": "B",
+          "label": "抓住手腕，四少爷喊疼",
+          "image_filename": "node2_b.png",
+          "video_filename": "node2_b.mp4",
+          "narration": "贺景川一把抓住手腕反握，四少爷疼得龇牙咧嘴：「疼疼疼！」",
+          "duration": 4
+        },
+        {
+          "id": "C",
+          "label": "原视频",
+          "duration": 0
+        }
+      ]
+    },
+    {
+      "id": "node3",
+      "trigger_time": 62,
+      "resume_time": 67,
+      "card_title": "张妈会怎么回答？",
+      "card_subtitle": "卑微求情，还是硬气护子？",
+      "social_proof": "已有 3.1w 人改写了这段",
+      "options": [
+        {
+          "id": "A",
+          "label": "「你凭什么打我儿子？」",
+          "image_filename": "node3_a.png",
+          "video_filename": "node3_a.mp4",
+          "narration": "张妈深吸一口气，指着四少爷，声音发抖但硬气：「你凭什么打我儿子？他做错了什么？」",
+          "duration": 4
+        },
+        {
+          "id": "B",
+          "label": "站着拍大腿喊冤",
+          "image_filename": "node3_b.png",
+          "video_filename": "node3_b.mp4",
+          "narration": "张妈站着拍大腿，一脸委屈：「我的儿啊！四少爷怎么这么打我的儿啊！还有没有天理啊！」",
+          "duration": 4
+        },
+        {
+          "id": "C",
+          "label": "原视频",
+          "duration": 0
+        }
+      ]
+    },
+    {
+      "id": "node4",
+      "trigger_time": 89,
+      "resume_time": 93,
+      "card_title": "贺景川最后的机会！",
+      "card_subtitle": "忍，还是刚？",
+      "social_proof": "已有 4.7w 人改写了这段",
+      "options": [
+        {
+          "id": "A",
+          "label": "震手弹开，四少爷后退",
+          "image_filename": "node4_a.png",
+          "video_filename": "node4_a.mp4",
+          "narration": "贺景川双手反扣四少爷揪衣领的手腕，猛地一震——四少爷被弹开，后退半步。",
+          "duration": 3.5
+        },
+        {
+          "id": "B",
+          "label": "冷笑直腰：只会欺负下人？",
+          "image_filename": "node4_b.png",
+          "video_filename": "node4_b.mp4",
+          "narration": "贺景川冷哼一声，自己挺直腰杆直视四少爷：「只会欺负下人？」四少爷被这眼神噎住，手不自觉松开。",
+          "duration": 3.5
+        },
+        {
+          "id": "C",
+          "label": "原视频",
+          "duration": 0
+        }
+      ]
+    }
+  ],
+  "ending": {
+    "title": "条条大路通罗马",
+    "lines": [
+      "捏碎杯子是路，狗撞腿也是路。",
+      "借力打偏是路，抓腕反拧也是路。",
+      "指着质问是路，拍腿喊冤也是路。",
+      "震手弹开是路，冷笑直腰也是路。",
+      "",
+      "但真正的逆转，不是贺景川怎么挨打——",
+      "而是容小姐看到，这个下人，有骨头。"
+    ]
+  }
+}

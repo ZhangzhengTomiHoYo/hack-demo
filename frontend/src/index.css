@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: #0a0a0a;
+  color: #fff;
+  font-family:
+    'PingFang SC',
+    'Microsoft YaHei',
+    system-ui,
+    -apple-system,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+
+#root {
+  background: radial-gradient(
+    ellipse at top,
+    rgba(75, 30, 163, 0.18) 0%,
+    rgba(0, 0, 0, 1) 70%
+  );
+}
+
+/* 卡片金色描边 + 紫色背景的可复用渐变 */
+.parallel-bg {
+  background: linear-gradient(
+    135deg,
+    rgba(75, 30, 163, 0.92) 0%,
+    rgba(122, 92, 255, 0.88) 100%
+  );
+}
+
+/* 隐藏 webkit 滚动条但保留滚动 */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}

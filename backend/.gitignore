@@ -1,0 +1,23 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# 依赖
+vendor/
+
+# 环境变量（包含 API key，绝不入库）
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+
+# 注意：video/ 下的 *.mp4 与 data/precomputed/ 都**主动入库**，
+# 让服务器 git pull 后开箱即用。如果以后媒体超过 GitHub 文件限制，
+# 再考虑 Git LFS 或外部对象存储。

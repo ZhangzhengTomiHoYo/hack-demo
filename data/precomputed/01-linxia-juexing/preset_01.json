@@ -1,0 +1,31 @@
+{
+  "parallel_title": "录音一响，渣男跪地",
+  "scenes": [
+    {
+      "index": 1,
+      "image_prompt": "中文女性掏出手机，眼神坚定，光从窗外打在脸上，手绘漫画风，电影分镜，近景",
+      "narration": "她没有再哭。她按下了播放键。",
+      "image_url": "https://placehold.co/600x600/2a1a4a/ffd166/png?text=Scene+1"
+    },
+    {
+      "index": 2,
+      "image_prompt": "餐厅全场静默，所有人看向尴尬男人，录音里传出对话，手绘漫画风，全景",
+      "narration": "整个餐厅，安静得能听见心碎的声音。",
+      "image_url": "https://placehold.co/600x600/2a1a4a/ffd166/png?text=Scene+2"
+    },
+    {
+      "index": 3,
+      "image_prompt": "男人跪地，表情扭曲，女人冷漠俯视，手绘漫画风，近景",
+      "narration": "他第一次跪下，不是为了求婚。",
+      "image_url": "https://placehold.co/600x600/2a1a4a/ffd166/png?text=Scene+3"
+    },
+    {
+      "index": 4,
+      "image_prompt": "女人转身走出餐厅，背影坚定，阳光从背后打过来，手绘漫画风，远景",
+      "narration": "有些道歉，不该由她来说。",
+      "image_url": "https://placehold.co/600x600/2a1a4a/ffd166/png?text=Scene+4"
+    }
+  ],
+  "share_hook": "我改写了《林夏觉醒》的结局，来看看 →",
+  "shuang_score": 9
+}
