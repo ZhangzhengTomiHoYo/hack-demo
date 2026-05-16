@@ -14,7 +14,8 @@ import react from '@vitejs/plugin-react';
  *     由 VITE_API_BASE_URL 控制（见 src/services/api.ts 的 apiURL 函数）
  */
 export default defineConfig(({ mode }) => {
-  const env = loadEnv(mode, process.cwd(), '');
+  // loadEnv 第二个参数是 envDir，传 "." 表示当前工作目录（vite 自动 resolve）
+  const env = loadEnv(mode, '.', '');
 
   return {
     plugins: [react()],
